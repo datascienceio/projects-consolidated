@@ -7,5 +7,5 @@ Figma Draw implemented to draw the designs
 ![ux_0](app-ux-.png)
 ![ux_1](app-ux-desgn-.png)
 ![ui_0](eclatant-ui-desgn.png)
-![drawings](drawings.png)
+
 
