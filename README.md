@@ -2,7 +2,7 @@ Projects-Consolidated:
 The projects mentioned as links in the [datascienceio.github.io](https://datascienceio.github.io) page:
 Figma Draw implemented to draw the designs
 ![drawing](spectacle.png)
-![drawing](thedrawing.png)
+![drawing](spectcles.png)
 ![drawing](drawinggg.png)
 ![Project](projectttt.png)
 ![Project](proje-webpage.png)
